@@ -1,0 +1,9 @@
+{
+  "type": "module",
+  "name": "my-app",
+  "version": "1.0.0",
+  "dependencies": {
+    "chalk": "^5.0.0",
+    "moment": "^2.30.1"
+  }
+}
